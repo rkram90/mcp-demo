@@ -3,6 +3,10 @@
 This is a simple **Model Context Protocol (MCP) server** built using Python and the `uv` package manager.  
 It demonstrates creating a basic MCP server with tools and connecting it to **Claude Desktop**.
 
+<a href="https://glama.ai/mcp/servers/@rkram90/mcp-demo">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@rkram90/mcp-demo/badge" alt="My UV Server MCP server" />
+</a>
+
 ---
 
 ## Quick Start
