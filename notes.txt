@@ -1,0 +1,22 @@
+UV Modern Python Package Manager
+--------------------------------
+| Action             | Command             |
+| ------------------ | ------------------- |
+| Create new project | `uv init myproject` |
+| Install package    | `uv add requests`   |
+| Run Python file    | `uv run script.py`  |
+| List dependencies  | `uv tree`           |
+| Sync dependencies  | `uv sync`           |
+
+
+🧩 Complete Steps to Create and Run a Simple MCP Server Using uv
+
+| Step | Command                    | Description                   |
+| ---- | -------------------------- | ----------------------------- |
+| 1    | `uv init my-mcp-server`    | Create new Python MCP project |
+| 2    | `uv add mcp[cli]`          | Add MCP SDK with CLI          |
+| 3    | `source venv/bin/activate` | Activate virtual environment  |
+| 4    | `server.py`                | Write your server code        |
+| 5    | `mcp dev server.py`        | Test and debug MCP server     |
+| 6    | `mcp install server.py`    | Add it to Claude Desktop      |
+
